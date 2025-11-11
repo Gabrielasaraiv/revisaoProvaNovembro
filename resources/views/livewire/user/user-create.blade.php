@@ -1,6 +1,11 @@
 <div class="mt-5">
-    @if (session()->has('success'))
-        <div class="alert alert-succes alert-dimiss">{{ session('success') }}</div>
+   @if (session()->has('success'))
+        <div class="alert alert-success alert-dismissible fade show" role="alert">
+            {{ session('success') }}
+            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+            <a href="{{ route('login') }}" class="btn btn-success">
+                Ir para o Login
+            </a>
     @endif
     <form wire:submit.prevent='store'>
         <div class="mb-3">
@@ -26,6 +31,7 @@
         </div>
 
         <button type="submit" class="btn btn-primary">Cadastrar Usuário</button>
+        <p><a class="link-opacity-100" href="{{route('login')}}">Já possuo cadastro</a></p>
     </form>
 </div>
 

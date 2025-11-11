@@ -2,6 +2,7 @@
 
 namespace App\Livewire\Produto;
 
+use App\Models\Produto;
 use App\Models\Produtos;
 use Livewire\Component;
 
@@ -11,14 +12,14 @@ class ProdutoIndex extends Component
 
     public function render()
     {
-        $produtos = Produtos::where('nome', 'like', '%'.$this->search. '%')->get();
+        $produtos = Produto::where('nome', 'like', '%'.$this->search. '%')->get();
 
         return view('livewire.produto.produto-index', compact('produtos'));
     }
 
     public function delete($produtosId)
 {
-    $produtos = Produtos::find($produtosId);
+    $produtos = Produto::find($produtosId);
 
     if($produtos){
         $produtos->delete();

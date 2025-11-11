@@ -28,5 +28,6 @@
         </div>
        
         <button type="submit" class="btn btn-primary">Cadastrar Produto</button>
+         <a class="btn btn-secondary" href="{{ route('produto.index') }}">Cancelar</a></p>
     </form>
 </div>

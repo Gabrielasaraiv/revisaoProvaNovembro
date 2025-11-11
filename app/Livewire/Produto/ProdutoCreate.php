@@ -2,6 +2,7 @@
 
 namespace App\Livewire\Produto;
 
+use App\Models\Produto;
 use App\Models\Produtos;
 use Livewire\Component;
 
@@ -29,7 +30,7 @@ class ProdutoCreate extends Component
     public function store(){
         $this->validate();
 
-        Produtos::create([
+        Produto::create([
             'nome'=> $this->nome,
             'quantidade'=> $this->quantidade,
             'preco'=>$this->preco

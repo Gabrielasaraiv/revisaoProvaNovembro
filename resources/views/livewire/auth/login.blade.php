@@ -20,5 +20,6 @@
             <label class="form-check-label" for="exampleCheck1">Check me out</label>
         </div>
         <button type="submit" class="btn btn-primary">Login</button>
+         <p><a class="link-opacity-100" href="{{route('user.create')}}">Não possuo cadastro</a></p>
     </form>
 </div>

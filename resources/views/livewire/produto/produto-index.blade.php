@@ -2,6 +2,7 @@
     <div class="mb-3">
         <input type="text" wire:model.live='search' class="form-control">
     </div>
+    <a class="btn btn-secondary" href="{{ route('dashboard') }}">Voltar</a></p>
 
     <div class="mt-5">
         <div class="card">

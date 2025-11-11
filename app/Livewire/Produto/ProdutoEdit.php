@@ -2,6 +2,7 @@
 
 namespace App\Livewire\Produto;
 
+use App\Models\Produto;
 use App\Models\Produtos;
 use Livewire\Component;
 
@@ -30,7 +31,7 @@ class ProdutoEdit extends Component
     public function mount($id){
     
         $this->produtoId = $id;
-        $produto = Produtos::find($this->produtoId);
+        $produto = Produto::find($this->produtoId);
 
         if($produto){
             $this->nome = $produto->nome;
@@ -42,7 +43,7 @@ class ProdutoEdit extends Component
     public function salvar(){
         $this->validate();
 
-        $produto = Produtos::find($this->produtoId);
+        $produto = Produto::find($this->produtoId);
 
         $produto->nome = $this->nome;
         $produto->quantidade = $this->quantidade;
